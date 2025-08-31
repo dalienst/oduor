@@ -42,8 +42,6 @@ const Passions = () => {
                   alt="Travel scene"
                   fill
                   sizes="100vw"
-                  width={700}
-                  height={475}
                   style={{ objectFit: "cover" }}
                   className="w-full h-full object-cover"
                 />
@@ -125,8 +123,6 @@ const Passions = () => {
                   src="/marcopolo.jpg"
                   fill
                   sizes="100vw"
-                  width={700}
-                  height={475}
                   style={{ objectFit: "cover" }}
                   alt="Scania truck"
                   className="w-full h-full object-cover"

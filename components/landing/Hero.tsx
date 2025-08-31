@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail } from "lucide-react";
-import heroImage from "@/assets/hero-bg.jpg";
+import heroImage from "@/public/banner.jpg";
 
 const Hero = () => {
   return (

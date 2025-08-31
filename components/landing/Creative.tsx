@@ -56,10 +56,6 @@ const Creative = () => {
               <Image
                 src="/creative.jpg"
                 fill
-                sizes="100vw"
-                width={700}
-                height={475}
-                style={{ objectFit: "cover" }}
                 alt="Creative workspace"
                 className="w-full h-full object-cover"
               />
